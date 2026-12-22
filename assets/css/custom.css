@@ -1,0 +1,81 @@
+/* Own Your Mortgage Ltd - small additions to Tailwind */
+
+section[id],
+main[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+[tabindex="-1"]:focus {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.hero-bg {
+  background-color: #1E3A5F;
+  background-image:
+    radial-gradient(60rem 30rem at 110% -10%, rgba(43, 168, 138, 0.28), transparent 60%),
+    radial-gradient(40rem 24rem at -10% 120%, rgba(43, 168, 138, 0.14), transparent 60%),
+    linear-gradient(160deg, #1E3A5F 0%, #172E4B 55%, #14202E 100%);
+}
+
+dialog.legal-dialog {
+  width: min(44rem, calc(100% - 2rem));
+  max-height: calc(100vh - 3rem);
+  max-height: calc(100dvh - 3rem);
+  padding: 0;
+  border: 0;
+  border-radius: 1rem;
+  color: #14202E;
+  background: #ffffff;
+  box-shadow: 0 25px 50px -12px rgba(20, 32, 46, 0.45);
+}
+
+dialog.legal-dialog::backdrop {
+  background: rgba(20, 32, 46, 0.7);
+}
+
+.legal-body h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #1E3A5F;
+}
+
+.legal-body p,
+.legal-body ul {
+  margin-bottom: 0.75rem;
+  line-height: 1.65;
+}
+
+.legal-body ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+
+.legal-body li {
+  margin-bottom: 0.25rem;
+}
+
+.legal-body a {
+  color: #1F7F68;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
